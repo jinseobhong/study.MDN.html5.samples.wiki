@@ -1,1 +1,0 @@
-[HTML - 웹 구조화](https://github.com/jinseobhong/git.studyMDN-html5-samples/wiki/HTML)
